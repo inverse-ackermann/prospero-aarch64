@@ -1,0 +1,5 @@
+_1 const -5.
+_2 var-x
+_3 var-y
+_4 add _2 _3
+_5 mul _1 _4
